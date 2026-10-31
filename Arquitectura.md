@@ -6,9 +6,9 @@
 src/main.tsx → src/app/App.tsx → src/app/routes.tsx
 ```
 
-Todas las páginas autenticadas son hijas de `DashboardLayout`, que renderiza `Topbar` + `Sidebar` + `<Outlet>`. `DashboardLayout` verifica la autenticación leyendo `localStorage.getItem("sicofar_token")`; si no existe, redirige a `/`.
+Todas las páginas autenticadas son hijas de `DashboardLayout`, que renderiza `Topbar` + `Sidebar` + `<Outlet>`. `DashboardLayout` verifica la autenticación leyendo `localStorage.getItem("recyops_token")`; si no existe, redirige a `/`.
 
-Existen dos roles: **ADMIN** y trabajadores regulares. `RutaAdmin` envuelve las rutas exclusivas de administrador y redirige a los no-admin a `/ingreso`.
+Existen tres roles: **OPERARIO**, **ADMIN** y **SUPERADMIN**. `RutaAdmin` envuelve las rutas exclusivas de administrador y redirige a los demás a `/ingreso`; `RutaSuperAdmin` protege `/plataforma` y redirige a `/inicio`. El listado completo está en [[Pantallas y Rutas]].
 
 ## Estructura de carpetas
 

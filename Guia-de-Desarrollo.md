@@ -5,10 +5,13 @@
 ```bash
 bun install       # instalar dependencias
 bun run dev        # servidor de desarrollo (proxy /api → localhost:8080)
+bun run typecheck  # chequeo de tipos (tsc --noEmit)
 bun run build      # build de producción
 ```
 
-No hay test runner configurado. El chequeo de tipos ocurre implícitamente vía Vite/TypeScript durante el build.
+No hay test runner configurado.
+
+Para levantar el sistema completo (backend + frontend + monitoreo) ver [Puesta en marcha](https://github.com/jnavarrop26/recyops-backend/wiki/Puesta-en-Marcha).
 
 ## Variables de entorno
 
@@ -16,7 +19,7 @@ No hay test runner configurado. El chequeo de tipos ocurre implícitamente vía 
 
 ## Backend
 
-El backend es un servicio Spring Boot separado (repo `recyops-backend`, no incluido en este repositorio). Toda la integración pasa por `clienteApi.ts` — ver [[Autenticacion y API]].
+El backend es un servicio Spring Boot separado ([recyops-backend](https://github.com/jnavarrop26/recyops-backend), con su [wiki](https://github.com/jnavarrop26/recyops-backend/wiki)). Toda la integración pasa por `clienteApi.ts` — ver [[Autenticacion y API]].
 
 ## Generación de documentos
 
